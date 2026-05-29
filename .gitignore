@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# 数据库（本地数据不上传）
+*.db
+
+# Vision-Code 内部文件
+.claude/
